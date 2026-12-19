@@ -1,0 +1,21 @@
+{
+  "pmcid": "PMC13856858",
+  "version": 1,
+  "pmid": 43178494,
+  "doi": "10.3389/fphar.2026.2047753",
+  "mid": null,
+  "title": "Strengthening the safety and effectiveness of treatment of neglected tropical diseases through digital surveillance and pharmacovigilance: a narrative review",
+  "citation": "Front Pharmacol. 2026 Nov 27;17:2047753. doi: 10.3389/fphar.2026.2047753",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "xml_url": "s3://pmc-oa-opendata/PMC13856858.1/PMC13856858.1.xml?md5=4a4bf10134e7f0d3609895fda82c34c4",
+  "text_url": "s3://pmc-oa-opendata/PMC13856858.1/PMC13856858.1.txt?md5=2dde77e8920bd45b99ee7863eb69f32d",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13856858.1/PMC13856858.1.pdf?md5=ff2f5935ab25b7d5d5187dd0ab2dd705",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13856858.1/fphar-17-2047753-g001.webp?md5=acad48502f60a65a7512d09edb0ff8d3",
+    "s3://pmc-oa-opendata/PMC13856858.1/fphar-17-2047753-g002.webp?md5=08ae587133556e1037a98c6a72f80d2f"
+  ]
+}

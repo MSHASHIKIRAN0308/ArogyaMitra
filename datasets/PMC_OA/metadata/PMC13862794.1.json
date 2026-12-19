@@ -1,0 +1,21 @@
+{
+  "pmcid": "PMC13862794",
+  "version": 1,
+  "pmid": 43180650,
+  "doi": "10.7759/cureus.119521",
+  "mid": null,
+  "title": "Comparative Evaluation of Detection Yield of Truenat® Mycobacterium tuberculosis (MTB) Assay and Ziehl–Neelsen Smear Microscopy in Suspected Pulmonary Tuberculosis: A Retrospective Laboratory-Based Study",
+  "citation": "Cureus. 2026 Nov 11;18(11):e119521. doi: 10.7759/cureus.119521",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "text_url": "s3://pmc-oa-opendata/PMC13862794.1/PMC13862794.1.txt?md5=6f04212a0a36c6784802b21fa51ae5b4",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13862794.1/PMC13862794.1.pdf?md5=29e2f67a01e3fdd0ab49e141ce8ab0a3",
+  "xml_url": "s3://pmc-oa-opendata/PMC13862794.1/PMC13862794.1.xml?md5=75f5b5252ecb4ef25ec41c2cb2d01d23",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13862794.1/cureus-0018-00000119521-i01.webp?md5=a3cdd4c5693989f09cc47bc6bdda4767",
+    "s3://pmc-oa-opendata/PMC13862794.1/cureus-0018-00000119521-i02.webp?md5=9b04cbe36f211410de08a7beee8537b4"
+  ]
+}

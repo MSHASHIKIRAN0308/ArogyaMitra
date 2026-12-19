@@ -1,0 +1,20 @@
+{
+  "pmcid": "PMC13856170",
+  "version": 1,
+  "pmid": 43178175,
+  "doi": "10.3389/fpsyg.2026.2018971",
+  "mid": null,
+  "title": "Psychometric properties of the Oviedo Sleep Questionnaire in a sample of Peruvian university students",
+  "citation": "Front Psychol. 2026 Nov 27;17:2018971. doi: 10.3389/fpsyg.2026.2018971",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "text_url": "s3://pmc-oa-opendata/PMC13856170.1/PMC13856170.1.txt?md5=aa670551ba79ce7c2d251e93d4d026f6",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13856170.1/PMC13856170.1.pdf?md5=9cb6a227cfec101a3bef866c134f610c",
+  "xml_url": "s3://pmc-oa-opendata/PMC13856170.1/PMC13856170.1.xml?md5=59f2a9ae47fcb330a4efd95b876a12e2",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13856170.1/fpsyg-17-2018971-g001.webp?md5=4a598770f982232a673874ab646133a6"
+  ]
+}

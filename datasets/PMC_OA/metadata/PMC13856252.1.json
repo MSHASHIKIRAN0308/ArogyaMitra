@@ -1,0 +1,22 @@
+{
+  "pmcid": "PMC13856252",
+  "version": 1,
+  "pmid": 43178467,
+  "doi": "10.3389/fpubh.2026.1895138",
+  "mid": null,
+  "title": "Substance use in Spanish adolescents with possible problem gambling: analysis of associated factors using three Spanish Nationwide population-based studies (2018–2023)",
+  "citation": "Front Public Health. 2026 Nov 27;14:1895138. doi: 10.3389/fpubh.2026.1895138",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13856252.1/PMC13856252.1.pdf?md5=fa1ce6a1db4a129893369f60169abd5e",
+  "text_url": "s3://pmc-oa-opendata/PMC13856252.1/PMC13856252.1.txt?md5=e085515c35a166a6845890af830a2abc",
+  "xml_url": "s3://pmc-oa-opendata/PMC13856252.1/PMC13856252.1.xml?md5=49ca0a788087fc8117878952fa9c0c8b",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13856252.1/Supplementary_file_1.docx?md5=e7c5962666df77f3f8b0d3fc5fe812ce",
+    "s3://pmc-oa-opendata/PMC13856252.1/Supplementary_file_2.docx?md5=359d70484b9ad8ad4eb086a7e514c5ad",
+    "s3://pmc-oa-opendata/PMC13856252.1/fpubh-14-1895138-g001.webp?md5=6479d0f7d791c6e4f738fc2ea102c8f1"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "pmcid": "PMC13856793",
+  "version": 1,
+  "pmid": 43178834,
+  "doi": "10.3389/fnut.2026.1957842",
+  "mid": null,
+  "title": "Diagnosis-informed nutritional and lifestyle management of sarcopenic obesity in Asian older adults: a population-aware narrative review",
+  "citation": "Front Nutr. 2026 Nov 27;13:1957842. doi: 10.3389/fnut.2026.1957842",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13856793.1/PMC13856793.1.pdf?md5=5bdd822442c5da65075debb7a743c537",
+  "text_url": "s3://pmc-oa-opendata/PMC13856793.1/PMC13856793.1.txt?md5=59322dae0154a73ba8122110e170e0fc",
+  "xml_url": "s3://pmc-oa-opendata/PMC13856793.1/PMC13856793.1.xml?md5=820ad81e7d97cd6c8a0462901230563c",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13856793.1/Supplementary_file_1.DOCX?md5=6b7e34808580893ae18c534c512fcacb",
+    "s3://pmc-oa-opendata/PMC13856793.1/fnut-13-1957842-g001.webp?md5=6795a03a98bb66a2110aa5d926c2e87d",
+    "s3://pmc-oa-opendata/PMC13856793.1/fnut-13-1957842-g002.webp?md5=52ad93d4ac756de66293034f18dfee75"
+  ]
+}

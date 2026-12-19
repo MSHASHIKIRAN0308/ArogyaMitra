@@ -1,0 +1,22 @@
+{
+  "pmcid": "PMC13858224",
+  "version": 1,
+  "pmid": 43177578,
+  "doi": "10.3390/foods15234294",
+  "mid": null,
+  "title": "A Governance-Focused Assessment of China’s Food and Nutrition Policies Using the Healthy Food Environment Policy Index: Leadership and Health in All Policies",
+  "citation": "Foods. 2026 Nov 27;15(23):4294. doi: 10.3390/foods15234294",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "text_url": "s3://pmc-oa-opendata/PMC13858224.1/PMC13858224.1.txt?md5=b356151784c6828598c97eaa93ebedd9",
+  "xml_url": "s3://pmc-oa-opendata/PMC13858224.1/PMC13858224.1.xml?md5=2b099b9c6aec1ce35a173e8e5f52281a",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13858224.1/PMC13858224.1.pdf?md5=95c8933ee7a5c905f710544ac43062bd",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13858224.1/foods-15-04294-g001.webp?md5=8f96c4b6b84461eb62ef0846877ef2e5",
+    "s3://pmc-oa-opendata/PMC13858224.1/foods-15-04294-g002.webp?md5=51bb304974020fa42eb3342fe2b7b391",
+    "s3://pmc-oa-opendata/PMC13858224.1/foods-15-04294-g003.webp?md5=18277a07223062a2d8a18f0378f2af6d"
+  ]
+}

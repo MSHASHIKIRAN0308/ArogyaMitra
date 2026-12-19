@@ -1,0 +1,20 @@
+{
+  "pmcid": "PMC13856863",
+  "version": 1,
+  "pmid": 43178500,
+  "doi": "10.3389/fimmu.2026.1937871",
+  "mid": null,
+  "title": "A narrative review of evidence for ketogenic diets and ketone body supplementation in inflammatory bowel disease",
+  "citation": "Front Immunol. 2026 Nov 27;17:1937871. doi: 10.3389/fimmu.2026.1937871",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "text_url": "s3://pmc-oa-opendata/PMC13856863.1/PMC13856863.1.txt?md5=3abad614bd6cccee053a19f6f14bb434",
+  "xml_url": "s3://pmc-oa-opendata/PMC13856863.1/PMC13856863.1.xml?md5=6192c18f611cd1a1da67650864cdb4ca",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13856863.1/PMC13856863.1.pdf?md5=c3bdbdf21611835c31d8e07853a29dd4",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13856863.1/fimmu-17-1937871-g001.webp?md5=86ec3887b1117ef70422a38da4bfd952"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "pmcid": "PMC13858598",
+  "version": 1,
+  "pmid": 43177593,
+  "doi": "10.3390/foods15234309",
+  "mid": null,
+  "title": "Gluten-Related Knowledge, Beliefs, Information Sources, and Gluten-Free Diet Adoption: An Exploratory Online Survey",
+  "citation": "Foods. 2026 Nov 29;15(23):4309. doi: 10.3390/foods15234309",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "text_url": "s3://pmc-oa-opendata/PMC13858598.1/PMC13858598.1.txt?md5=e8dfbde0c4eca79aec17a609b62c4c7e",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13858598.1/PMC13858598.1.pdf?md5=f0a276af230d5e6b1ccff9bc848d5a05",
+  "xml_url": "s3://pmc-oa-opendata/PMC13858598.1/PMC13858598.1.xml?md5=b0790e68397c0ccc089c3c46e3da9693",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13858598.1/foods-15-04309-g001.webp?md5=36d5ee299593bf6de77324fbdc51db15",
+    "s3://pmc-oa-opendata/PMC13858598.1/foods-15-04309-g002.webp?md5=c360c3940af550537bb9d51f9c5fad85",
+    "s3://pmc-oa-opendata/PMC13858598.1/foods-15-04309-g003.webp?md5=924a99063739995451d16ab308f34536",
+    "s3://pmc-oa-opendata/PMC13858598.1/foods-15-04309-g004a.webp?md5=e231d815bf3b25204f4b540e7ca65c41",
+    "s3://pmc-oa-opendata/PMC13858598.1/foods-15-04309-g004b.webp?md5=3f19b87ac756a8e68b26881638637995",
+    "s3://pmc-oa-opendata/PMC13858598.1/foods-15-04309-g005.webp?md5=ada04dc85625314fbf71fe8e152c58a0",
+    "s3://pmc-oa-opendata/PMC13858598.1/foods-15-04309-g006.webp?md5=7681a453e20f15a8f4096f7bcc4bbfe0",
+    "s3://pmc-oa-opendata/PMC13858598.1/foods-15-04309-s001.zip?md5=fe22af5e569728edcff2f034f13f260c"
+  ]
+}

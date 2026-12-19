@@ -1,0 +1,33 @@
+{
+  "pmcid": "PMC13856149",
+  "version": 1,
+  "pmid": 43178444,
+  "doi": "10.3389/frai.2026.1977708",
+  "mid": null,
+  "title": "An Adaptive Knowledge eXploration optimiser with explainable hybrid feature selection for chronic kidney disease prediction",
+  "citation": "Front Artif Intell. 2026 Nov 27;9:1977708. doi: 10.3389/frai.2026.1977708",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13856149.1/PMC13856149.1.pdf?md5=b0a504a8fa584ddae0758219ad48fdce",
+  "xml_url": "s3://pmc-oa-opendata/PMC13856149.1/PMC13856149.1.xml?md5=6135cac745856971f9377521d2e3e04c",
+  "text_url": "s3://pmc-oa-opendata/PMC13856149.1/PMC13856149.1.txt?md5=fc48ec3c3aeb3a24fb80d2e9d448e922",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13856149.1/Data_Sheet_1.pdf?md5=1141ecd328da47601daa280cc3bcef3f",
+    "s3://pmc-oa-opendata/PMC13856149.1/frai-09-1977708-g0001.webp?md5=f8f183820970d326d4f71159fa1a398e",
+    "s3://pmc-oa-opendata/PMC13856149.1/frai-09-1977708-g0002.webp?md5=177ea164c9944b616328a8948acaa8bf",
+    "s3://pmc-oa-opendata/PMC13856149.1/frai-09-1977708-g0003.webp?md5=8deba10c3421afe40e55fbe6d8284b76",
+    "s3://pmc-oa-opendata/PMC13856149.1/frai-09-1977708-g0004.webp?md5=3e2539debb5839b603c08611a6189479",
+    "s3://pmc-oa-opendata/PMC13856149.1/frai-09-1977708-g0005.webp?md5=0e679f4b71ed92e4e6a6c46613bf9916",
+    "s3://pmc-oa-opendata/PMC13856149.1/frai-09-1977708-g0006.webp?md5=a3590e9f223ba9f40f303e6e8934e914",
+    "s3://pmc-oa-opendata/PMC13856149.1/frai-09-1977708-g0007.webp?md5=c105b3c29c95f8c404628494ed08c1e6",
+    "s3://pmc-oa-opendata/PMC13856149.1/frai-09-1977708-g0008.webp?md5=780e0f8529814f81bc5646a623708e0e",
+    "s3://pmc-oa-opendata/PMC13856149.1/frai-09-1977708-g0009.webp?md5=297e95d42704bf2c022d1d6b2747f545",
+    "s3://pmc-oa-opendata/PMC13856149.1/frai-09-1977708-g0010.webp?md5=ae84b3673e39199c60ab9803858d9076",
+    "s3://pmc-oa-opendata/PMC13856149.1/frai-09-1977708-g0011.webp?md5=f39608c21ba8f239a5799495f4389add",
+    "s3://pmc-oa-opendata/PMC13856149.1/frai-09-1977708-t001.webp?md5=5826eb78dcd5fa341f82f7e62f85e706",
+    "s3://pmc-oa-opendata/PMC13856149.1/frai-09-1977708-t002.webp?md5=b5fec6b4cef741928f990685461c7559"
+  ]
+}

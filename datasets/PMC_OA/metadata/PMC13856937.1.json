@@ -1,0 +1,22 @@
+{
+  "pmcid": "PMC13856937",
+  "version": 1,
+  "pmid": 43178895,
+  "doi": "10.3389/fpubh.2026.1893343",
+  "mid": null,
+  "title": "Smart older adults care system adoption, social capital, and mental health among community-dwelling older adults in China: a cross-sectional survey and agent-based simulation study",
+  "citation": "Front Public Health. 2026 Nov 27;14:1893343. doi: 10.3389/fpubh.2026.1893343",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "text_url": "s3://pmc-oa-opendata/PMC13856937.1/PMC13856937.1.txt?md5=b02c806d83d31161d764113187d2d2af",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13856937.1/PMC13856937.1.pdf?md5=5b07396c2e6a7f6f6d612a4f72b2161e",
+  "xml_url": "s3://pmc-oa-opendata/PMC13856937.1/PMC13856937.1.xml?md5=3607c1d375928b6734baa8841248b90e",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13856937.1/fpubh-14-1893343-g0001.webp?md5=00f8cd6a558aa12b9bdbdfdd6dfa812a",
+    "s3://pmc-oa-opendata/PMC13856937.1/fpubh-14-1893343-g0002.webp?md5=5b13455b742f5132fe3e387e6fa17c65",
+    "s3://pmc-oa-opendata/PMC13856937.1/fpubh-14-1893343-g0003.webp?md5=233a31fd223520b8e93bf3517c331e95"
+  ]
+}

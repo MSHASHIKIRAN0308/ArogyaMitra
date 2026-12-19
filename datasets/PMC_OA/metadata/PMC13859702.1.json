@@ -1,0 +1,23 @@
+{
+  "pmcid": "PMC13859702",
+  "version": 1,
+  "pmid": 43177679,
+  "doi": "10.3390/foods15234395",
+  "mid": null,
+  "title": "Antimicrobial Resistance and Foodborne Bacterial Contamination in Raw Goat Milk as a Potential Public Health Concern in Thailand",
+  "citation": "Foods. 2026 Dec 4;15(23):4395. doi: 10.3390/foods15234395",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13859702.1/PMC13859702.1.pdf?md5=da60d357fd7add2f9b457b29947fa391",
+  "xml_url": "s3://pmc-oa-opendata/PMC13859702.1/PMC13859702.1.xml?md5=ac09cc6374d22a72bdb86b86a521cb6c",
+  "text_url": "s3://pmc-oa-opendata/PMC13859702.1/PMC13859702.1.txt?md5=820d10471df52e2b6dff078341515741",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13859702.1/foods-15-04395-g001.webp?md5=79f4225f1b52dd6221e38ea11433b905",
+    "s3://pmc-oa-opendata/PMC13859702.1/foods-15-04395-g002.webp?md5=0bcf41d115eaf35a8c70b457b3ddb6e5",
+    "s3://pmc-oa-opendata/PMC13859702.1/foods-15-04395-g003.webp?md5=12b28e6fbe7fdeba9207b376f570b561",
+    "s3://pmc-oa-opendata/PMC13859702.1/foods-15-04395-g004.webp?md5=98c7fa6d5c65e5fc3544622899bd4036"
+  ]
+}

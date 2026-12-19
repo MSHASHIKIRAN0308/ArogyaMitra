@@ -1,0 +1,26 @@
+{
+  "pmcid": "PMC13855777",
+  "version": 1,
+  "pmid": 43178242,
+  "doi": "10.3389/fnut.2026.1980118",
+  "mid": null,
+  "title": "GERI-NutriRisk-ICU: an APACHE-contextualized, hospital-robust, and nutrition-aware domain-updated framework for mortality risk stratification in older ICU patients",
+  "citation": "Front Nutr. 2026 Nov 27;13:1980118. doi: 10.3389/fnut.2026.1980118",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13855777.1/PMC13855777.1.pdf?md5=91d38bb4dbc1488631e06449579cea1d",
+  "text_url": "s3://pmc-oa-opendata/PMC13855777.1/PMC13855777.1.txt?md5=12471e288874e4039ac2b9825f2dabac",
+  "xml_url": "s3://pmc-oa-opendata/PMC13855777.1/PMC13855777.1.xml?md5=a2bc8c23d1c4b3e6ab17b176e613843a",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13855777.1/Supplementary_file_1.pdf?md5=ec46de66406fb65aacde5dd480fc46ed",
+    "s3://pmc-oa-opendata/PMC13855777.1/fnut-13-1980118-g0001.webp?md5=e47ae5fdbedec7b1f2ca15b81b675398",
+    "s3://pmc-oa-opendata/PMC13855777.1/fnut-13-1980118-g0002.webp?md5=592840893cac2efe93b8388d6bbc08ea",
+    "s3://pmc-oa-opendata/PMC13855777.1/fnut-13-1980118-g0003.webp?md5=a9810e3982e9ebd90071758426326bbd",
+    "s3://pmc-oa-opendata/PMC13855777.1/fnut-13-1980118-g0004.webp?md5=74bb7c192c8981c2da62736edff4f9a4",
+    "s3://pmc-oa-opendata/PMC13855777.1/fnut-13-1980118-g0005.webp?md5=58d87d74c882d3efae0f1807aa5820b1",
+    "s3://pmc-oa-opendata/PMC13855777.1/fnut-13-1980118-g0006.webp?md5=69422b2a69db60b6fa29051753677078"
+  ]
+}

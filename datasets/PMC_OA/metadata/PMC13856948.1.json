@@ -1,0 +1,20 @@
+{
+  "pmcid": "PMC13856948",
+  "version": 1,
+  "pmid": 43178893,
+  "doi": "10.3389/fpubh.2026.1962207",
+  "mid": null,
+  "title": "The Mental Health Communication Ecology Model: linking communication quality, literacy, and care in public mental health",
+  "citation": "Front Public Health. 2026 Nov 27;14:1962207. doi: 10.3389/fpubh.2026.1962207",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "xml_url": "s3://pmc-oa-opendata/PMC13856948.1/PMC13856948.1.xml?md5=1d5b48512d3d69d1f0975c826704eea1",
+  "text_url": "s3://pmc-oa-opendata/PMC13856948.1/PMC13856948.1.txt?md5=d8fa0c242058f097adf8b818b61e7b9b",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13856948.1/PMC13856948.1.pdf?md5=67a93c5d5bed5827763824d9af6dc3ea",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13856948.1/fpubh-14-1962207-g001.webp?md5=1aba59884da58208f0828eedde315dbb"
+  ]
+}

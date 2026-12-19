@@ -1,0 +1,21 @@
+{
+  "pmcid": "PMC13856299",
+  "version": 1,
+  "pmid": 43178531,
+  "doi": "10.3389/fpubh.2026.1994698",
+  "mid": null,
+  "title": "Community TCM AI health services for older adults: a public source analysis of three cases and a proposed adherence support framework",
+  "citation": "Front Public Health. 2026 Nov 27;14:1994698. doi: 10.3389/fpubh.2026.1994698",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "text_url": "s3://pmc-oa-opendata/PMC13856299.1/PMC13856299.1.txt?md5=10b4d59479bd28887d5307c4ec8dd50c",
+  "xml_url": "s3://pmc-oa-opendata/PMC13856299.1/PMC13856299.1.xml?md5=56fa77a1b509baa3d52a7f6727f61c24",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13856299.1/PMC13856299.1.pdf?md5=2928ba5a8deec8f896bbfa93a2b098fc",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13856299.1/Table_1.docx?md5=9dcb84630a3a65aa302a5a31e23a4ca7",
+    "s3://pmc-oa-opendata/PMC13856299.1/fpubh-14-1994698-g001.webp?md5=c930796f9e3fc55e50a0eae233400e54"
+  ]
+}

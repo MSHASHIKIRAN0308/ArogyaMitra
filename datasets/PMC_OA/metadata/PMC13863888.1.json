@@ -1,0 +1,32 @@
+{
+  "pmcid": "PMC13863888",
+  "version": 1,
+  "pmid": 43182489,
+  "doi": "10.7717/peerj.22068",
+  "mid": null,
+  "title": "Incidence and case fatality of melioidosis in Thailand: a systematic review and meta-analysis",
+  "citation": "PeerJ. 2026 Dec 10;14:e22068. doi: 10.7717/peerj.22068",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "text_url": "s3://pmc-oa-opendata/PMC13863888.1/PMC13863888.1.txt?md5=0a1b28b820a35730b5a91b7ef7217f75",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13863888.1/PMC13863888.1.pdf?md5=48fd31760c5ab8834b85fa603d766467",
+  "xml_url": "s3://pmc-oa-opendata/PMC13863888.1/PMC13863888.1.xml?md5=365e98592e358467c9729d40c602a20a",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13863888.1/peerj-14-22068-g001.webp?md5=90d771871f79a2a1b95a3eb18e5b0008",
+    "s3://pmc-oa-opendata/PMC13863888.1/peerj-14-22068-g002.webp?md5=083411cccf546e09e167c5f73aed6a10",
+    "s3://pmc-oa-opendata/PMC13863888.1/peerj-14-22068-g003.webp?md5=bd59e45f52f10a92182531ca010c3d45",
+    "s3://pmc-oa-opendata/PMC13863888.1/peerj-14-22068-g004.webp?md5=56afa0fef6ac901c5bff99baa48686e3",
+    "s3://pmc-oa-opendata/PMC13863888.1/peerj-14-22068-g005.webp?md5=cdaf66c7b9659c7172ca7d4faa15ef93",
+    "s3://pmc-oa-opendata/PMC13863888.1/peerj-14-22068-g006.webp?md5=b27f4f02ff6c1bff5d222c0cb98b8ce6",
+    "s3://pmc-oa-opendata/PMC13863888.1/peerj-14-22068-g007.webp?md5=6cb60bfaf76d0396b64674baa7d18a07",
+    "s3://pmc-oa-opendata/PMC13863888.1/peerj-14-22068-s001.xlsx?md5=1eb7d0044217c86ceaa9dc0f2a5d0bc2",
+    "s3://pmc-oa-opendata/PMC13863888.1/peerj-14-22068-s002.docx?md5=9dbd6e408f23dc06708cda4494e00265",
+    "s3://pmc-oa-opendata/PMC13863888.1/peerj-14-22068-s003.docx?md5=b2f861d822b63ced4c6af3974dd64950",
+    "s3://pmc-oa-opendata/PMC13863888.1/peerj-14-22068-s004.docx?md5=1fc1b9bc96fad04d3983806ca991605e",
+    "s3://pmc-oa-opendata/PMC13863888.1/peerj-14-22068-s005.docx?md5=d22b3f181ed5f5334d6fd17ea15a0bbb",
+    "s3://pmc-oa-opendata/PMC13863888.1/peerj-14-22068-s006.docx?md5=55b190ec4842ffed2983c7548875b7ef"
+  ]
+}

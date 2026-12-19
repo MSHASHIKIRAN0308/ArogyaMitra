@@ -1,0 +1,28 @@
+{
+  "pmcid": "PMC13856850",
+  "version": 1,
+  "pmid": 43178875,
+  "doi": "10.3389/fimmu.2026.2002800",
+  "mid": null,
+  "title": "Regulation of intestinal microbiota enhancement of immune mechanisms by traditional Chinese medicine polysaccharides",
+  "citation": "Front Immunol. 2026 Nov 27;17:2002800. doi: 10.3389/fimmu.2026.2002800",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "text_url": "s3://pmc-oa-opendata/PMC13856850.1/PMC13856850.1.txt?md5=ee71c39462d47db98baa7fdaf28ed9ca",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13856850.1/PMC13856850.1.pdf?md5=7d097ff7ba533a8bbfabcb13ee97e110",
+  "xml_url": "s3://pmc-oa-opendata/PMC13856850.1/PMC13856850.1.xml?md5=671f071c0fa3767dd9e260bf3d5b2ff4",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13856850.1/fimmu-17-2002800-g001.webp?md5=634728139ee1301b0ef9e9577e77e0e0",
+    "s3://pmc-oa-opendata/PMC13856850.1/fimmu-17-2002800-g002.webp?md5=9b6581932715979ccc98407866c7979a",
+    "s3://pmc-oa-opendata/PMC13856850.1/fimmu-17-2002800-g003.webp?md5=e79a083b91427e7533512d3ebb08b001",
+    "s3://pmc-oa-opendata/PMC13856850.1/fimmu-17-2002800-g004.webp?md5=853e744bc0d7c5f83806bfff727f8096",
+    "s3://pmc-oa-opendata/PMC13856850.1/fimmu-17-2002800-g005.webp?md5=41b12a5cd61b140cb5d3ff571ef606de",
+    "s3://pmc-oa-opendata/PMC13856850.1/fimmu-17-2002800-g006.webp?md5=e5578f6082de6202ac1efbfeebfae826",
+    "s3://pmc-oa-opendata/PMC13856850.1/fimmu-17-2002800-g007.webp?md5=943c21163ad51e02d5439c2ffae87dcd",
+    "s3://pmc-oa-opendata/PMC13856850.1/fimmu-17-2002800-g008.webp?md5=5c67bcd78872677b8117ee77dbeaf6a2",
+    "s3://pmc-oa-opendata/PMC13856850.1/fimmu-17-2002800-g009.webp?md5=09df36d2b9ed85941e6419fcc39ddbc4"
+  ]
+}

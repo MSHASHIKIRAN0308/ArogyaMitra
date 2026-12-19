@@ -1,0 +1,29 @@
+{
+  "pmcid": "PMC13859222",
+  "version": 1,
+  "pmid": 43177627,
+  "doi": "10.3390/foods15234342",
+  "mid": null,
+  "title": "Extraction and In Vitro Activity of Heritage Grains: Unveiling Their Biological Potential",
+  "citation": "Foods. 2026 Dec 1;15(23):4342. doi: 10.3390/foods15234342",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13859222.1/PMC13859222.1.pdf?md5=984b58d680373d7b0fe6c0113f9e3908",
+  "xml_url": "s3://pmc-oa-opendata/PMC13859222.1/PMC13859222.1.xml?md5=c397b734ad7e6a4c2a8764bb0c7543c4",
+  "text_url": "s3://pmc-oa-opendata/PMC13859222.1/PMC13859222.1.txt?md5=debc40304f3eae4cb0efb590bf14a2b9",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13859222.1/foods-15-04342-g001.webp?md5=68f3ecae55a694049800941dec31c20f",
+    "s3://pmc-oa-opendata/PMC13859222.1/foods-15-04342-g002.webp?md5=299280029d6651ff6339a9f49e07b76a",
+    "s3://pmc-oa-opendata/PMC13859222.1/foods-15-04342-g003.webp?md5=58106e613803c7b63b9e44d7c4f8a8ff",
+    "s3://pmc-oa-opendata/PMC13859222.1/foods-15-04342-g004.webp?md5=f481e660684e4cd1b74f93515abc8d53",
+    "s3://pmc-oa-opendata/PMC13859222.1/foods-15-04342-g005.webp?md5=a27bff6d88ce971cdb35d19ef8336be4",
+    "s3://pmc-oa-opendata/PMC13859222.1/foods-15-04342-g006.webp?md5=93b6e951164fdeb73ccbe66f01a60be4",
+    "s3://pmc-oa-opendata/PMC13859222.1/foods-15-04342-g007.webp?md5=f01ebf0e3b624f873270975bd54af44d",
+    "s3://pmc-oa-opendata/PMC13859222.1/foods-15-04342-g008.webp?md5=19d0cf0464468f9dc9d7121497592438",
+    "s3://pmc-oa-opendata/PMC13859222.1/foods-15-04342-g009.webp?md5=c3eeea9f2a4a9427d7ffd8917de42873",
+    "s3://pmc-oa-opendata/PMC13859222.1/foods-15-04342-s001.zip?md5=98db17996615f52e24cb42e6e74430f5"
+  ]
+}

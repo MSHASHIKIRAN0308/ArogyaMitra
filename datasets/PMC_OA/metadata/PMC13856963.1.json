@@ -1,0 +1,22 @@
+{
+  "pmcid": "PMC13856963",
+  "version": 1,
+  "pmid": 43178901,
+  "doi": "10.3389/fped.2026.1987838",
+  "mid": null,
+  "title": "Sensitization to food and inhalant allergens in children in Chengdu China: differences by age, sex, and season",
+  "citation": "Front Pediatr. 2026 Nov 27;14:1987838. doi: 10.3389/fped.2026.1987838",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13856963.1/PMC13856963.1.pdf?md5=76c43594616bf61740950176e44c8066",
+  "xml_url": "s3://pmc-oa-opendata/PMC13856963.1/PMC13856963.1.xml?md5=76102e6b255e3ba3b80c6bbf2b1a92ba",
+  "text_url": "s3://pmc-oa-opendata/PMC13856963.1/PMC13856963.1.txt?md5=d46607e3d220232ec9d89154ecfe42b6",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13856963.1/Table1.pdf?md5=81637e8f50df981aa03babaae6ec367e",
+    "s3://pmc-oa-opendata/PMC13856963.1/fped-14-1987838-g001.webp?md5=eefe49433023643cf3ed365b91a5d29d",
+    "s3://pmc-oa-opendata/PMC13856963.1/fped-14-1987838-g002.webp?md5=b7869ebc302b1c7e50e8acc841934471"
+  ]
+}

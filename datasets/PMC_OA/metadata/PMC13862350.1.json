@@ -1,0 +1,24 @@
+{
+  "pmcid": "PMC13862350",
+  "version": 1,
+  "pmid": 43178769,
+  "doi": "10.1097/pq9.0000000000000963",
+  "mid": null,
+  "title": "Improving Attendance in a Prediabetes Clinic: A Quality Improvement Report",
+  "citation": "Pediatr Qual Saf. 2026 Dec 11;11(6):e963. doi: 10.1097/pq9.0000000000000963",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13862350.1/PMC13862350.1.pdf?md5=4101532a2d1a9a48b9b4f0c89af324da",
+  "xml_url": "s3://pmc-oa-opendata/PMC13862350.1/PMC13862350.1.xml?md5=d337c9183ddb36351f4d0748c28bbc93",
+  "text_url": "s3://pmc-oa-opendata/PMC13862350.1/PMC13862350.1.txt?md5=a826e6e1666dca20dbc660f5188b1001",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13862350.1/pqs-11-e963-g001.webp?md5=f837264e648db0960ad7727f6f0bba20",
+    "s3://pmc-oa-opendata/PMC13862350.1/pqs-11-e963-g002.webp?md5=0e46334ca3dfc93886dd47c87d144e23",
+    "s3://pmc-oa-opendata/PMC13862350.1/pqs-11-e963-g003.webp?md5=bd9d52bd8178c981e7dfeed84cca7269",
+    "s3://pmc-oa-opendata/PMC13862350.1/pqs-11-e963-g004.webp?md5=24516be2c017a16908db73c5848eb084",
+    "s3://pmc-oa-opendata/PMC13862350.1/pqs-11-e963-g005.webp?md5=1d8d0a24c4858bb3e4cd87c46a835c69"
+  ]
+}

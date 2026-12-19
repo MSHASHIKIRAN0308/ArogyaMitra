@@ -1,0 +1,27 @@
+{
+  "pmcid": "PMC13858090",
+  "version": 1,
+  "pmid": 43177573,
+  "doi": "10.3390/foods15234289",
+  "mid": null,
+  "title": "The Protective Effects of Mulberry Concentrates on Liver Injury and Gut Microbiota Dysbiosis in Mice Fed a High-Fat Diet",
+  "citation": "Foods. 2026 Nov 27;15(23):4289. doi: 10.3390/foods15234289",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13858090.1/PMC13858090.1.pdf?md5=d92c87655b9937f3570e238c67be2cf6",
+  "xml_url": "s3://pmc-oa-opendata/PMC13858090.1/PMC13858090.1.xml?md5=9c53955d462d5518252882e221563778",
+  "text_url": "s3://pmc-oa-opendata/PMC13858090.1/PMC13858090.1.txt?md5=077e4877545a5d77fbc294658127161e",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13858090.1/foods-15-04289-g001.webp?md5=891052a36b3bce1ea1d7583316f3c141",
+    "s3://pmc-oa-opendata/PMC13858090.1/foods-15-04289-g002.webp?md5=31a574a99202e81d8cb8123795c705f0",
+    "s3://pmc-oa-opendata/PMC13858090.1/foods-15-04289-g003.webp?md5=4964d27957e231db2cea35d486d1e3ed",
+    "s3://pmc-oa-opendata/PMC13858090.1/foods-15-04289-g004.webp?md5=a0b815b8e17bf532b59fe4040908152a",
+    "s3://pmc-oa-opendata/PMC13858090.1/foods-15-04289-g005.webp?md5=0ed10e08d1e0e1c6737de2e830116c8a",
+    "s3://pmc-oa-opendata/PMC13858090.1/foods-15-04289-g006.webp?md5=d74a09aed065f35c6bd51ea6c47fe33b",
+    "s3://pmc-oa-opendata/PMC13858090.1/foods-15-04289-g007.webp?md5=bf494230cd9800f1e98041de828c4441",
+    "s3://pmc-oa-opendata/PMC13858090.1/foods-15-04289-s001.zip?md5=4af6653e84498708cabea02597b7b9d4"
+  ]
+}

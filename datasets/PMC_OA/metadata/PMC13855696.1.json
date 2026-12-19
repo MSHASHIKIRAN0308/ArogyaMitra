@@ -1,0 +1,24 @@
+{
+  "pmcid": "PMC13855696",
+  "version": 1,
+  "pmid": 43178150,
+  "doi": "10.3389/fphar.2026.2036555",
+  "mid": null,
+  "title": "Efficacy and safety of praziquantel, albendazole, and tribendimidine for Clonorchis sinensis infection: an updated systematic review and dose-response meta-analysis",
+  "citation": "Front Pharmacol. 2026 Nov 27;17:2036555. doi: 10.3389/fphar.2026.2036555",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "text_url": "s3://pmc-oa-opendata/PMC13855696.1/PMC13855696.1.txt?md5=f6996d044f5e76b3e92e88817c528bf6",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13855696.1/PMC13855696.1.pdf?md5=bbf638b059611cb032cff87af67c5d07",
+  "xml_url": "s3://pmc-oa-opendata/PMC13855696.1/PMC13855696.1.xml?md5=c5c8ee745d9f2bb5265fcb0fd7b4f44e",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13855696.1/DataSheet1.pdf?md5=4279eb80f45b4a9a8bfdee72a3b37f02",
+    "s3://pmc-oa-opendata/PMC13855696.1/fphar-17-2036555-g001.webp?md5=6173fd40977c13716d1890395a629a8b",
+    "s3://pmc-oa-opendata/PMC13855696.1/fphar-17-2036555-g002.webp?md5=1c3765319512ee513e90632a048feb22",
+    "s3://pmc-oa-opendata/PMC13855696.1/fphar-17-2036555-g003.webp?md5=5d98042f5c01072b43f5a8c9c1015170",
+    "s3://pmc-oa-opendata/PMC13855696.1/fphar-17-2036555-g004.webp?md5=93a4be99db7df9dd8025f72275648781"
+  ]
+}

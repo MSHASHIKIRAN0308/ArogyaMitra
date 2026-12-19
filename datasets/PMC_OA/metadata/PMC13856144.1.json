@@ -1,0 +1,21 @@
+{
+  "pmcid": "PMC13856144",
+  "version": 1,
+  "pmid": 43178436,
+  "doi": "10.3389/fpubh.2026.2020198",
+  "mid": null,
+  "title": "Development and initial validation of the self-reported CBRN knowledge and protective-behavior orientation scale",
+  "citation": "Front Public Health. 2026 Nov 27;14:2020198. doi: 10.3389/fpubh.2026.2020198",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13856144.1/PMC13856144.1.pdf?md5=5ba7535de0f7183d68068d78836de599",
+  "xml_url": "s3://pmc-oa-opendata/PMC13856144.1/PMC13856144.1.xml?md5=e982b4e13364afb1e754b5094ac1ac5b",
+  "text_url": "s3://pmc-oa-opendata/PMC13856144.1/PMC13856144.1.txt?md5=a01fd9b4e98756f67f49bd57d3366da2",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13856144.1/Data_Sheet_1.pdf?md5=205e12399c0ba82c3542e0d93de5cc5f",
+    "s3://pmc-oa-opendata/PMC13856144.1/fpubh-14-2020198-g001.webp?md5=ab981a3554c10a33a8c906da7f4d4832"
+  ]
+}

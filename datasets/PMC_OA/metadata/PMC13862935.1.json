@@ -1,0 +1,24 @@
+{
+  "pmcid": "PMC13862935",
+  "version": 1,
+  "pmid": 43102979,
+  "doi": "10.2196/112445",
+  "mid": null,
+  "title": "Cocreated Immersive Virtual Reality for Nutrition Education in Autistic Children and Adolescents: Development and Usability Study",
+  "citation": "JMIR Form Res. 2026 Nov 27;10:e112445. doi: 10.2196/112445",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "text_url": "s3://pmc-oa-opendata/PMC13862935.1/PMC13862935.1.txt?md5=e33dfb60125a0b5e608fb689b25a2ff7",
+  "xml_url": "s3://pmc-oa-opendata/PMC13862935.1/PMC13862935.1.xml?md5=e99d35d500b28e2dcf0be1f457f4f11c",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13862935.1/PMC13862935.1.pdf?md5=e8275fb970e5ced303532e8b98d19dca",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13862935.1/formative_v10i1e112445_app1.pdf?md5=33ffeddbfe166ba8553b071034efa0d7",
+    "s3://pmc-oa-opendata/PMC13862935.1/formative_v10i1e112445_app2.pdf?md5=04fe9a9ca8857813341471e841574fdf",
+    "s3://pmc-oa-opendata/PMC13862935.1/formative_v10i1e112445_fig1.webp?md5=5552fec9cb639be33c525a512bc6469e",
+    "s3://pmc-oa-opendata/PMC13862935.1/formative_v10i1e112445_fig2.webp?md5=4d54208e6db9227925d4b0d89a4b934c",
+    "s3://pmc-oa-opendata/PMC13862935.1/formative_v10i1e112445_fig3.webp?md5=34c716096a6915f25ad40f2278b0ef29"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "pmcid": "PMC13862934",
+  "version": 1,
+  "pmid": 43102977,
+  "doi": "10.2196/109903",
+  "mid": null,
+  "title": "National Nutrition Week Engagement and Behavioral Adherence to Dietary Recommendations Across BMI Categories in Chinese Adults: Cross-Sectional Study",
+  "citation": "JMIR Public Health Surveill. 2026 Nov 27;12:e109903. doi: 10.2196/109903",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "text_url": "s3://pmc-oa-opendata/PMC13862934.1/PMC13862934.1.txt?md5=5e10f07f2d7455875548131d08c1c6e6",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13862934.1/PMC13862934.1.pdf?md5=a7e0bfd3419d2371672c9dd3ca9b9aad",
+  "xml_url": "s3://pmc-oa-opendata/PMC13862934.1/PMC13862934.1.xml?md5=d943d56b95724c4b1e73a6fbbd044c83",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13862934.1/publichealth_v12i1e109903_app1.docx?md5=0821b5c7cf0dba31f628b84aec6d1344",
+    "s3://pmc-oa-opendata/PMC13862934.1/publichealth_v12i1e109903_app2.docx?md5=a89f7351d26d5f790f2e32b950006eb7",
+    "s3://pmc-oa-opendata/PMC13862934.1/publichealth_v12i1e109903_app3.docx?md5=271741b83fee2ba80a10fd8237dcd3b3",
+    "s3://pmc-oa-opendata/PMC13862934.1/publichealth_v12i1e109903_fig1.webp?md5=a16b2cb3e9576509706bcfe33731f25f",
+    "s3://pmc-oa-opendata/PMC13862934.1/publichealth_v12i1e109903_fig2.webp?md5=3cdbc721f7a9d6fa0d3bacfde320131a",
+    "s3://pmc-oa-opendata/PMC13862934.1/publichealth_v12i1e109903_fig3.webp?md5=563cba5c7da8a822c6932737d06d28b3"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "pmcid": "PMC13855792",
+  "version": 1,
+  "pmid": 43178300,
+  "doi": "10.3389/fendo.2026.2027009",
+  "mid": null,
+  "title": "Phenotypic heterogeneity within operationally defined cardiovascular-kidney-metabolic syndrome stage 2 across three cohorts and an independent clinical sample",
+  "citation": "Front Endocrinol (Lausanne). 2026 Nov 27;17:2027009. doi: 10.3389/fendo.2026.2027009",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13855792.1/PMC13855792.1.pdf?md5=215e0fab8a3a19c3f8deac0a5a5f5c40",
+  "text_url": "s3://pmc-oa-opendata/PMC13855792.1/PMC13855792.1.txt?md5=7bcb055bf8a5883dbc94d4fe51292d0b",
+  "xml_url": "s3://pmc-oa-opendata/PMC13855792.1/PMC13855792.1.xml?md5=6c2d5a20dfde7277914bd40101d1797c",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13855792.1/Table1.docx?md5=b2383389c83bf43a2fde28ec6b869955",
+    "s3://pmc-oa-opendata/PMC13855792.1/fendo-17-2027009-g001.webp?md5=055e491e7daf249cb6c3ce283bbad39f",
+    "s3://pmc-oa-opendata/PMC13855792.1/fendo-17-2027009-g002.webp?md5=74fd29dbf0a95967a9fca9978cbef183",
+    "s3://pmc-oa-opendata/PMC13855792.1/fendo-17-2027009-g003.webp?md5=815e068343062d5bffe817eac632ce78"
+  ]
+}

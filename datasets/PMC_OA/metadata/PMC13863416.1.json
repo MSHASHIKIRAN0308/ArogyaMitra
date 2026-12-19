@@ -1,0 +1,20 @@
+{
+  "pmcid": "PMC13863416",
+  "version": 1,
+  "pmid": 43180172,
+  "doi": "10.1093/eurpub/ckag225",
+  "mid": null,
+  "title": "Associations between gambling products and harm: evidence from a representative population sample in Finland",
+  "citation": "Eur J Public Health. 2026 Dec 12;36(6):ckag225. doi: 10.1093/eurpub/ckag225",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13863416.1/PMC13863416.1.pdf?md5=a2ca9d7b826503a6aad64195d01ec170",
+  "text_url": "s3://pmc-oa-opendata/PMC13863416.1/PMC13863416.1.txt?md5=987242a536538bc24182021593bccd9b",
+  "xml_url": "s3://pmc-oa-opendata/PMC13863416.1/PMC13863416.1.xml?md5=96919e5fe71cc43256606fcbafc64833",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13863416.1/ckag225_supplementary_data.docx?md5=d1f59ca0c7615107cfd00fc3dbbfbfbf"
+  ]
+}

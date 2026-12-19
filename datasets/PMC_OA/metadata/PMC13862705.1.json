@@ -1,0 +1,26 @@
+{
+  "pmcid": "PMC13862705",
+  "version": 1,
+  "pmid": 43173309,
+  "doi": "10.1186/s41687-026-01264-1",
+  "mid": null,
+  "title": "Supporting quality improvement at a tertiary Australian health service through consolidated reporting of patient-reported outcomes from multiple clinical quality registries",
+  "citation": "J Patient Rep Outcomes. 2026 Nov 28;10:244. doi: 10.1186/s41687-026-01264-1",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13862705.1/PMC13862705.1.pdf?md5=8cecd07400be205986ff0ad865e7c42b",
+  "text_url": "s3://pmc-oa-opendata/PMC13862705.1/PMC13862705.1.txt?md5=c0f9b1c1a304441d4f1071770f994765",
+  "xml_url": "s3://pmc-oa-opendata/PMC13862705.1/PMC13862705.1.xml?md5=42dd34780d09e6fa04488c1715e3d735",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13862705.1/41687_2026_1264_Fig1_HTML.webp?md5=b8d2a276970e9ee04f197c0fdbc96fd7",
+    "s3://pmc-oa-opendata/PMC13862705.1/41687_2026_1264_Fig2_HTML.webp?md5=9ba85a29dacf4ebcbf5bcd9c06e16eb1",
+    "s3://pmc-oa-opendata/PMC13862705.1/41687_2026_1264_Fig3_HTML.webp?md5=9fd63fa94755bedf1bd86d78469e668a",
+    "s3://pmc-oa-opendata/PMC13862705.1/41687_2026_1264_Fig4_HTML.webp?md5=f63347890378c11652328c6ab6ce644b",
+    "s3://pmc-oa-opendata/PMC13862705.1/41687_2026_1264_Fig5_HTML.webp?md5=755bbd991f6e858f1ad8d82e1c5724ac",
+    "s3://pmc-oa-opendata/PMC13862705.1/41687_2026_1264_Fig6_HTML.webp?md5=408da1f76f27d522d639806d9aaddeb5",
+    "s3://pmc-oa-opendata/PMC13862705.1/41687_2026_1264_MOESM1_ESM.docx?md5=5d0a07571b80d807270331d17b7b1a50"
+  ]
+}

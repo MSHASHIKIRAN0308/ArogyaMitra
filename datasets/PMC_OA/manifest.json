@@ -1,0 +1,1013 @@
+{
+  "search_candidates": 120,
+  "downloaded": 50,
+  "rejected": 28,
+  "errors": 0,
+  "license_breakdown": {
+    "CC BY": 50
+  },
+  "entries": [
+    {
+      "pmcid": "PMC13864127",
+      "title": "Associations between unsupported hypertension-related dietary supplement beliefs, purchase intentions, and the sharing intention of generative artificial intelligence health information: A cross-sectional study in Japan",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13864127/",
+      "license": "JSON:CC BY / JATS:None",
+      "publication_date": "2026-12",
+      "download_status": "rejected: JATS XML license mismatch or unverifiable",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863955",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863955/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-ND' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863888",
+      "version_id": "PMC13863888.1",
+      "title": "Incidence and case fatality of melioidosis in Thailand: a systematic review and meta-analysis",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863888/",
+      "license": "CC BY",
+      "publication_date": "2026-12-10",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13863888.1.xml",
+      "metadata_file": "metadata/PMC13863888.1.json"
+    },
+    {
+      "pmcid": "PMC13864145",
+      "title": "Co-design of a community pharmacy-based cardiovascular diseases risk screening service: A multi-stakeholder modified e-Delphi consensus study",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13864145/",
+      "license": "JSON:CC BY / JATS:None",
+      "publication_date": "2027-03",
+      "download_status": "rejected: JATS XML license mismatch or unverifiable",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863909",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863909/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863864",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863864/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863942",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863942/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-ND' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863765",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863765/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-ND' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863758",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863758/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-ND' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863729",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863729/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-ND' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863552",
+      "title": "Enhancing community-based One Health surveillance: Insights from the ALERT game-based case study in Cameroon",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863552/",
+      "license": "JSON:CC BY / JATS:None",
+      "publication_date": "2026-12",
+      "download_status": "rejected: JATS XML license mismatch or unverifiable",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863588",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863588/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-ND' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863844",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863844/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-ND' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863937",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863937/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-ND' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863928",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863928/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863457",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863457/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-ND' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863480",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863480/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-ND' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863172",
+      "version_id": "PMC13863172.1",
+      "title": "A novel comprehension and exploration of the relationship between uric acid and chronic kidney disease: A cross-sectional study of CHNS",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863172/",
+      "license": "CC BY",
+      "publication_date": "2026-12",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13863172.1.xml",
+      "metadata_file": "metadata/PMC13863172.1.json"
+    },
+    {
+      "pmcid": "PMC13862790",
+      "version_id": "PMC13862790.1",
+      "title": "Ambulatory blood pressure monitoring phenotypes and circadian blood pressure patterns among adults referred for diagnostic evaluation at Aga Khan University Hospital, Nairobi, Kenya: a retrospective cross-sectional study",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862790/",
+      "license": "CC BY",
+      "publication_date": "2026-06-28",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13862790.1.xml",
+      "metadata_file": "metadata/PMC13862790.1.json"
+    },
+    {
+      "pmcid": "PMC13862783",
+      "version_id": "PMC13862783.1",
+      "title": "Prevalence and factors associated with waterpipe tobacco smoking in South Africa: a scoping review",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862783/",
+      "license": "CC BY",
+      "publication_date": "2026-06-17",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13862783.1.xml",
+      "metadata_file": "metadata/PMC13862783.1.json"
+    },
+    {
+      "pmcid": "PMC13862794",
+      "version_id": "PMC13862794.1",
+      "title": "Comparative Evaluation of Detection Yield of Truenat® Mycobacterium tuberculosis (MTB) Assay and Ziehl–Neelsen Smear Microscopy in Suspected Pulmonary Tuberculosis: A Retrospective Laboratory-Based Study",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862794/",
+      "license": "CC BY",
+      "publication_date": "2026-11-11",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13862794.1.xml",
+      "metadata_file": "metadata/PMC13862794.1.json"
+    },
+    {
+      "pmcid": "PMC13862791",
+      "version_id": "PMC13862791.1",
+      "title": "Assessment of the early warning system preparedness level in the Central African Republic in the context of Mpox endemicity, 2025",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862791/",
+      "license": "CC BY",
+      "publication_date": "2026-06-26",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13862791.1.xml",
+      "metadata_file": "metadata/PMC13862791.1.json"
+    },
+    {
+      "pmcid": "PMC13862723",
+      "title": "Why Does Evolutionary Epidemiology Matter for Infectious Disease Prevention and Control?",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862723/",
+      "license": "JSON:CC BY / JATS:None",
+      "publication_date": "2026-12-11",
+      "download_status": "rejected: JATS XML license mismatch or unverifiable",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13863415",
+      "version_id": "PMC13863415.1",
+      "title": "The ASPHER Academy: European professional certification for public health educators",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863415/",
+      "license": "CC BY",
+      "publication_date": "2026-12",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13863415.1.xml",
+      "metadata_file": "metadata/PMC13863415.1.json"
+    },
+    {
+      "pmcid": "PMC13863416",
+      "version_id": "PMC13863416.1",
+      "title": "Associations between gambling products and harm: evidence from a representative population sample in Finland",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863416/",
+      "license": "CC BY",
+      "publication_date": "2026-12",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13863416.1.xml",
+      "metadata_file": "metadata/PMC13863416.1.json"
+    },
+    {
+      "pmcid": "PMC13862993",
+      "title": "Biogenic Amines in Edible Mushrooms: Integrating Fungal Metabolism, Microbial Interactions, and Food Safety",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862993/",
+      "license": "JSON:CC BY / JATS:None",
+      "publication_date": "2026-12-12",
+      "download_status": "rejected: JATS XML license mismatch or unverifiable",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13862705",
+      "version_id": "PMC13862705.1",
+      "title": "Supporting quality improvement at a tertiary Australian health service through consolidated reporting of patient-reported outcomes from multiple clinical quality registries",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862705/",
+      "license": "CC BY",
+      "publication_date": "2026-11-28",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13862705.1.xml",
+      "metadata_file": "metadata/PMC13862705.1.json"
+    },
+    {
+      "pmcid": "PMC13863029",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863029/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-ND' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13862658",
+      "version_id": "PMC13862658.1",
+      "title": "The Association Between Diet and Depression in Patients with Coronary Artery Disease – A Scoping Review of Contemporary Literature",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862658/",
+      "license": "CC BY",
+      "publication_date": "2026-12-11",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13862658.1.xml",
+      "metadata_file": "metadata/PMC13862658.1.json"
+    },
+    {
+      "pmcid": "PMC13862573",
+      "version_id": "PMC13862573.1",
+      "title": "Cross-sectional association of food consumption with plasma fatty acid composition and estimated desaturase activities in adolescents: the PANIC Study",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862573/",
+      "license": "CC BY",
+      "publication_date": "2026-12-11",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13862573.1.xml",
+      "metadata_file": "metadata/PMC13862573.1.json"
+    },
+    {
+      "pmcid": "PMC13862935",
+      "version_id": "PMC13862935.1",
+      "title": "Cocreated Immersive Virtual Reality for Nutrition Education in Autistic Children and Adolescents: Development and Usability Study",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862935/",
+      "license": "CC BY",
+      "publication_date": "2026",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13862935.1.xml",
+      "metadata_file": "metadata/PMC13862935.1.json"
+    },
+    {
+      "pmcid": "PMC13862934",
+      "version_id": "PMC13862934.1",
+      "title": "National Nutrition Week Engagement and Behavioral Adherence to Dietary Recommendations Across BMI Categories in Chinese Adults: Cross-Sectional Study",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862934/",
+      "license": "CC BY",
+      "publication_date": "2026",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13862934.1.xml",
+      "metadata_file": "metadata/PMC13862934.1.json"
+    },
+    {
+      "pmcid": "PMC13857603",
+      "version_id": "PMC13857603.1",
+      "title": "Economic evaluation of stepped adherence support and choice-based differentiated pre-exposure prophylaxis (PrEP) delivery for pregnant and postpartum women in South Africa",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13857603/",
+      "license": "CC BY",
+      "publication_date": "2026-12-02",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13857603.1.xml",
+      "metadata_file": "metadata/PMC13857603.1.json"
+    },
+    {
+      "pmcid": "PMC13857602",
+      "version_id": "PMC13857602.1",
+      "title": "Nutrition and Seasonal Malaria Chemoprevention in Sub-Saharan Africa: A Systematic Review and Meta-analysis",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13857602/",
+      "license": "CC BY",
+      "publication_date": "2026-12-04",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13857602.1.xml",
+      "metadata_file": "metadata/PMC13857602.1.json"
+    },
+    {
+      "pmcid": "PMC13857596",
+      "version_id": "PMC13857596.1",
+      "title": "Geospatial ethics for public health intervention monitoring and targeting: an applied framework from Ghana and Nigeria",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13857596/",
+      "license": "CC BY",
+      "publication_date": "2026-12-04",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13857596.1.xml",
+      "metadata_file": "metadata/PMC13857596.1.json"
+    },
+    {
+      "pmcid": "PMC13857563",
+      "version_id": "PMC13857563.1",
+      "title": "Continuous, Privacy-Preserving Monitoring of Patient Mobility and Room Visitations in the ICU Using Depth-Based Computer Vision",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13857563/",
+      "license": "CC BY",
+      "publication_date": "2026-12-01",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13857563.1.xml",
+      "metadata_file": "metadata/PMC13857563.1.json"
+    },
+    {
+      "pmcid": "PMC13862355",
+      "version_id": "PMC13862355.1",
+      "title": "Improving Postoperative Nutrition for Neonates with Critical Congenital Heart Disease through Quality Improvement",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862355/",
+      "license": "CC BY",
+      "publication_date": "2026",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13862355.1.xml",
+      "metadata_file": "metadata/PMC13862355.1.json"
+    },
+    {
+      "pmcid": "PMC13857427",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13857427/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13856963",
+      "version_id": "PMC13856963.1",
+      "title": "Sensitization to food and inhalant allergens in children in Chengdu China: differences by age, sex, and season",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856963/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856963.1.xml",
+      "metadata_file": "metadata/PMC13856963.1.json"
+    },
+    {
+      "pmcid": "PMC13856937",
+      "version_id": "PMC13856937.1",
+      "title": "Smart older adults care system adoption, social capital, and mental health among community-dwelling older adults in China: a cross-sectional survey and agent-based simulation study",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856937/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856937.1.xml",
+      "metadata_file": "metadata/PMC13856937.1.json"
+    },
+    {
+      "pmcid": "PMC13856948",
+      "version_id": "PMC13856948.1",
+      "title": "The Mental Health Communication Ecology Model: linking communication quality, literacy, and care in public mental health",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856948/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856948.1.xml",
+      "metadata_file": "metadata/PMC13856948.1.json"
+    },
+    {
+      "pmcid": "PMC13856850",
+      "version_id": "PMC13856850.1",
+      "title": "Regulation of intestinal microbiota enhancement of immune mechanisms by traditional Chinese medicine polysaccharides",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856850/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856850.1.xml",
+      "metadata_file": "metadata/PMC13856850.1.json"
+    },
+    {
+      "pmcid": "PMC13856793",
+      "version_id": "PMC13856793.1",
+      "title": "Diagnosis-informed nutritional and lifestyle management of sarcopenic obesity in Asian older adults: a population-aware narrative review",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856793/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856793.1.xml",
+      "metadata_file": "metadata/PMC13856793.1.json"
+    },
+    {
+      "pmcid": "PMC13862350",
+      "version_id": "PMC13862350.1",
+      "title": "Improving Attendance in a Prediabetes Clinic: A Quality Improvement Report",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862350/",
+      "license": "CC BY",
+      "publication_date": "2026",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13862350.1.xml",
+      "metadata_file": "metadata/PMC13862350.1.json"
+    },
+    {
+      "pmcid": "PMC13862305",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862305/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-ND' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13856299",
+      "version_id": "PMC13856299.1",
+      "title": "Community TCM AI health services for older adults: a public source analysis of three cases and a proposed adherence support framework",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856299/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856299.1.xml",
+      "metadata_file": "metadata/PMC13856299.1.json"
+    },
+    {
+      "pmcid": "PMC13856931",
+      "title": "Associations Between Dietary Components and Erectile Dysfunction: Insights From Machine Learning and Two Interpretive Approaches",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856931/",
+      "license": "JSON:CC BY / JATS:None",
+      "publication_date": "2026-12-11",
+      "download_status": "rejected: JATS XML license mismatch or unverifiable",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13856939",
+      "version_id": "PMC13856939.1",
+      "title": "The impact of Adverse Childhood Experiences on psychological health and wellbeing in adulthood: a scoping review",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856939/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856939.1.xml",
+      "metadata_file": "metadata/PMC13856939.1.json"
+    },
+    {
+      "pmcid": "PMC13856863",
+      "version_id": "PMC13856863.1",
+      "title": "A narrative review of evidence for ketogenic diets and ketone body supplementation in inflammatory bowel disease",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856863/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856863.1.xml",
+      "metadata_file": "metadata/PMC13856863.1.json"
+    },
+    {
+      "pmcid": "PMC13856858",
+      "version_id": "PMC13856858.1",
+      "title": "Strengthening the safety and effectiveness of treatment of neglected tropical diseases through digital surveillance and pharmacovigilance: a narrative review",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856858/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856858.1.xml",
+      "metadata_file": "metadata/PMC13856858.1.json"
+    },
+    {
+      "pmcid": "PMC13856252",
+      "version_id": "PMC13856252.1",
+      "title": "Substance use in Spanish adolescents with possible problem gambling: analysis of associated factors using three Spanish Nationwide population-based studies (2018–2023)",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856252/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856252.1.xml",
+      "metadata_file": "metadata/PMC13856252.1.json"
+    },
+    {
+      "pmcid": "PMC13856152",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856152/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-ND' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13856149",
+      "version_id": "PMC13856149.1",
+      "title": "An Adaptive Knowledge eXploration optimiser with explainable hybrid feature selection for chronic kidney disease prediction",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856149/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856149.1.xml",
+      "metadata_file": "metadata/PMC13856149.1.json"
+    },
+    {
+      "pmcid": "PMC13856144",
+      "version_id": "PMC13856144.1",
+      "title": "Development and initial validation of the self-reported CBRN knowledge and protective-behavior orientation scale",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856144/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856144.1.xml",
+      "metadata_file": "metadata/PMC13856144.1.json"
+    },
+    {
+      "pmcid": "PMC13856671",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856671/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-SA' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13856675",
+      "title": "",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856675/",
+      "license": "",
+      "publication_date": "",
+      "download_status": "rejected: license 'CC BY-NC-SA' is not CC BY or CC0",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13856563",
+      "title": "Biotic Approaches to Acrylamide Mitigation: A Narrative Review of Probiotics, Prebiotics, Synbiotics, and Postbiotics in Food Systems and Biological Models",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856563/",
+      "license": "JSON:CC BY / JATS:None",
+      "publication_date": "2026-12-10",
+      "download_status": "rejected: JATS XML license mismatch or unverifiable",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13856581",
+      "version_id": "PMC13856581.1",
+      "title": "Universal Hypovitaminosis D and Its Clinicobiological Correlates in Hormone Receptor-Positive Breast Cancer: A Single-Center Moroccan Study",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856581/",
+      "license": "CC BY",
+      "publication_date": "2026-11-10",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856581.1.xml",
+      "metadata_file": "metadata/PMC13856581.1.json"
+    },
+    {
+      "pmcid": "PMC13856576",
+      "title": "The reemergence and evolution of Chikungunya virus",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856576/",
+      "license": "JSON:CC BY / JATS:None",
+      "publication_date": "2026-12-10",
+      "download_status": "rejected: JATS XML license mismatch or unverifiable",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13855792",
+      "version_id": "PMC13855792.1",
+      "title": "Phenotypic heterogeneity within operationally defined cardiovascular-kidney-metabolic syndrome stage 2 across three cohorts and an independent clinical sample",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13855792/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13855792.1.xml",
+      "metadata_file": "metadata/PMC13855792.1.json"
+    },
+    {
+      "pmcid": "PMC13856433",
+      "version_id": "PMC13856433.1",
+      "title": "Sustained effects of a tobacco cessation online training program: A multicenter pre-post interventional study",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856433/",
+      "license": "CC BY",
+      "publication_date": "2026",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856433.1.xml",
+      "metadata_file": "metadata/PMC13856433.1.json"
+    },
+    {
+      "pmcid": "PMC13856329",
+      "title": "Geographic Variations in Diet Quantity and Micronutrient Inadequacy at the Household Level in Bangladesh",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856329/",
+      "license": "JSON:CC BY / JATS:None",
+      "publication_date": "2026-12-10",
+      "download_status": "rejected: JATS XML license mismatch or unverifiable",
+      "formats": []
+    },
+    {
+      "pmcid": "PMC13855777",
+      "version_id": "PMC13855777.1",
+      "title": "GERI-NutriRisk-ICU: an APACHE-contextualized, hospital-robust, and nutrition-aware domain-updated framework for mortality risk stratification in older ICU patients",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13855777/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13855777.1.xml",
+      "metadata_file": "metadata/PMC13855777.1.json"
+    },
+    {
+      "pmcid": "PMC13856170",
+      "version_id": "PMC13856170.1",
+      "title": "Psychometric properties of the Oviedo Sleep Questionnaire in a sample of Peruvian university students",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856170/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856170.1.xml",
+      "metadata_file": "metadata/PMC13856170.1.json"
+    },
+    {
+      "pmcid": "PMC13856028",
+      "version_id": "PMC13856028.1",
+      "title": "Editorial: Perioperative optimisation in elderly orthopaedic patients: role of sarcopenia, nutrition, and risk prediction",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856028/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13856028.1.xml",
+      "metadata_file": "metadata/PMC13856028.1.json"
+    },
+    {
+      "pmcid": "PMC13855696",
+      "version_id": "PMC13855696.1",
+      "title": "Efficacy and safety of praziquantel, albendazole, and tribendimidine for Clonorchis sinensis infection: an updated systematic review and dose-response meta-analysis",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13855696/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13855696.1.xml",
+      "metadata_file": "metadata/PMC13855696.1.json"
+    },
+    {
+      "pmcid": "PMC13859048",
+      "version_id": "PMC13859048.1",
+      "title": "Effects of Lacticaseibacillus paracasei-Saccharomyces cerevisiae Co-Fermented Cyperus esculentus L. Tuber Milk on High-Fat Diet-Induced Obesity: An Exploratory Multi-Omics Study",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13859048/",
+      "license": "CC BY",
+      "publication_date": "2026-12-06",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13859048.1.xml",
+      "metadata_file": "metadata/PMC13859048.1.json"
+    },
+    {
+      "pmcid": "PMC13859702",
+      "version_id": "PMC13859702.1",
+      "title": "Antimicrobial Resistance and Foodborne Bacterial Contamination in Raw Goat Milk as a Potential Public Health Concern in Thailand",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13859702/",
+      "license": "CC BY",
+      "publication_date": "2026-12-04",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13859702.1.xml",
+      "metadata_file": "metadata/PMC13859702.1.json"
+    },
+    {
+      "pmcid": "PMC13859255",
+      "version_id": "PMC13859255.1",
+      "title": "A Review of Craft Knowledge Transmission and Quality Standardization in the Cross-Border Dissemination of Traditional Foods",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13859255/",
+      "license": "CC BY",
+      "publication_date": "2026-12-03",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13859255.1.xml",
+      "metadata_file": "metadata/PMC13859255.1.json"
+    },
+    {
+      "pmcid": "PMC13858961",
+      "version_id": "PMC13858961.1",
+      "title": "Food Inflation, Remittances, and Undernourishment: Quantile Evidence from Low- and Lower-Middle-Income Countries",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13858961/",
+      "license": "CC BY",
+      "publication_date": "2026-12-03",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13858961.1.xml",
+      "metadata_file": "metadata/PMC13858961.1.json"
+    },
+    {
+      "pmcid": "PMC13859047",
+      "version_id": "PMC13859047.1",
+      "title": "Colorful Trust, Confusing Choice: Consumer Use of Front-of-Pack Nutrition Labels and Implications for Agri-Food Producers in Romania",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13859047/",
+      "license": "CC BY",
+      "publication_date": "2026-12-02",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13859047.1.xml",
+      "metadata_file": "metadata/PMC13859047.1.json"
+    },
+    {
+      "pmcid": "PMC13858457",
+      "version_id": "PMC13858457.1",
+      "title": "Exploring the Link Between Salmonella in Chicken Ceca and Salmonella in Finished Chicken Carcasses",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13858457/",
+      "license": "CC BY",
+      "publication_date": "2026-12-02",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13858457.1.xml",
+      "metadata_file": "metadata/PMC13858457.1.json"
+    },
+    {
+      "pmcid": "PMC13859222",
+      "version_id": "PMC13859222.1",
+      "title": "Extraction and In Vitro Activity of Heritage Grains: Unveiling Their Biological Potential",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13859222/",
+      "license": "CC BY",
+      "publication_date": "2026-12-01",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13859222.1.xml",
+      "metadata_file": "metadata/PMC13859222.1.json"
+    },
+    {
+      "pmcid": "PMC13858598",
+      "version_id": "PMC13858598.1",
+      "title": "Gluten-Related Knowledge, Beliefs, Information Sources, and Gluten-Free Diet Adoption: An Exploratory Online Survey",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13858598/",
+      "license": "CC BY",
+      "publication_date": "2026-11-29",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13858598.1.xml",
+      "metadata_file": "metadata/PMC13858598.1.json"
+    },
+    {
+      "pmcid": "PMC13858224",
+      "version_id": "PMC13858224.1",
+      "title": "A Governance-Focused Assessment of China’s Food and Nutrition Policies Using the Healthy Food Environment Policy Index: Leadership and Health in All Policies",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13858224/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13858224.1.xml",
+      "metadata_file": "metadata/PMC13858224.1.json"
+    },
+    {
+      "pmcid": "PMC13858090",
+      "version_id": "PMC13858090.1",
+      "title": "The Protective Effects of Mulberry Concentrates on Liver Injury and Gut Microbiota Dysbiosis in Mice Fed a High-Fat Diet",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13858090/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13858090.1.xml",
+      "metadata_file": "metadata/PMC13858090.1.json"
+    },
+    {
+      "pmcid": "PMC13858857",
+      "version_id": "PMC13858857.1",
+      "title": "A Broad-Host-Range Bacteriophage vB-SENS-JZ291 Reduces Multidrug-Resistant Salmonella in Diverse Food Matrices",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13858857/",
+      "license": "CC BY",
+      "publication_date": "2026-11-27",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13858857.1.xml",
+      "metadata_file": "metadata/PMC13858857.1.json"
+    },
+    {
+      "pmcid": "PMC13857948",
+      "version_id": "PMC13857948.1",
+      "title": "Protein as a Consumer Cue: How Do Consumers Perceive Naturally Protein-Rich and Protein-Positioned Foods?",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13857948/",
+      "license": "CC BY",
+      "publication_date": "2026-11-25",
+      "download_status": "downloaded",
+      "formats": [
+        "JATS XML",
+        "JSON metadata"
+      ],
+      "xml_file": "xml/PMC13857948.1.xml",
+      "metadata_file": "metadata/PMC13857948.1.json"
+    }
+  ]
+}

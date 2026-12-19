@@ -1,0 +1,22 @@
+{
+  "pmcid": "PMC13856939",
+  "version": 1,
+  "pmid": 43178522,
+  "doi": "10.3389/fpubh.2026.1927826",
+  "mid": null,
+  "title": "The impact of Adverse Childhood Experiences on psychological health and wellbeing in adulthood: a scoping review",
+  "citation": "Front Public Health. 2026 Nov 27;14:1927826. doi: 10.3389/fpubh.2026.1927826",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "text_url": "s3://pmc-oa-opendata/PMC13856939.1/PMC13856939.1.txt?md5=3e176d8296217a583072d6a0b0eb3ae1",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13856939.1/PMC13856939.1.pdf?md5=cdd799fd0d1bbeec3f73b76bd198f5fd",
+  "xml_url": "s3://pmc-oa-opendata/PMC13856939.1/PMC13856939.1.xml?md5=89088a6649c2aedf7e7433987e99f9c3",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13856939.1/Supplementary_file_1.DOCX?md5=32a6b211412f533607b88372ecf3cf27",
+    "s3://pmc-oa-opendata/PMC13856939.1/fpubh-14-1927826-g001.webp?md5=a2d93f1440e17239690655334f2e6a24",
+    "s3://pmc-oa-opendata/PMC13856939.1/fpubh-14-1927826-g002.webp?md5=eb14e7735079eb7123d278e8e2ad643f"
+  ]
+}

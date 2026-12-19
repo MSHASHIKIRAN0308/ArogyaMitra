@@ -1,0 +1,27 @@
+{
+  "pmcid": "PMC13859048",
+  "version": 1,
+  "pmid": 43177692,
+  "doi": "10.3390/foods15234406",
+  "mid": null,
+  "title": "Effects of Lacticaseibacillus paracasei-Saccharomyces cerevisiae Co-Fermented Cyperus esculentus L. Tuber Milk on High-Fat Diet-Induced Obesity: An Exploratory Multi-Omics Study",
+  "citation": "Foods. 2026 Dec 6;15(23):4406. doi: 10.3390/foods15234406",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13859048.1/PMC13859048.1.pdf?md5=7017f4371df45c9c0ca12df7d3b8852d",
+  "text_url": "s3://pmc-oa-opendata/PMC13859048.1/PMC13859048.1.txt?md5=e3748eb5cc4673153746dd506b3037de",
+  "xml_url": "s3://pmc-oa-opendata/PMC13859048.1/PMC13859048.1.xml?md5=e23ed3d814a28fa0ddf9853d64e40674",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13859048.1/foods-15-04406-g001.webp?md5=c533d1a07fb051d6a56287bd9a0402a7",
+    "s3://pmc-oa-opendata/PMC13859048.1/foods-15-04406-g002.webp?md5=fb2c43a44714e6f9c66d59ef236c4252",
+    "s3://pmc-oa-opendata/PMC13859048.1/foods-15-04406-g003.webp?md5=bbde8fcce651d2ef8f125a9c4ef52842",
+    "s3://pmc-oa-opendata/PMC13859048.1/foods-15-04406-g004.webp?md5=d0812906aa0a70b533f569500c8ec262",
+    "s3://pmc-oa-opendata/PMC13859048.1/foods-15-04406-g005.webp?md5=ec09979d058359446e438f3fb23e71d6",
+    "s3://pmc-oa-opendata/PMC13859048.1/foods-15-04406-g006.webp?md5=87683501fb3708b170ceba6bb4695108",
+    "s3://pmc-oa-opendata/PMC13859048.1/foods-15-04406-g007.webp?md5=246420e5e2c5518bd37cf370ba5da14f",
+    "s3://pmc-oa-opendata/PMC13859048.1/foods-15-04406-s001.zip?md5=eccd130a9f918ae0d7afce3463e4d4b2"
+  ]
+}

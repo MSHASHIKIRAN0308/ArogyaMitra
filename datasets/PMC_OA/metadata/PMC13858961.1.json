@@ -1,0 +1,21 @@
+{
+  "pmcid": "PMC13858961",
+  "version": 1,
+  "pmid": 43177654,
+  "doi": "10.3390/foods15234370",
+  "mid": null,
+  "title": "Food Inflation, Remittances, and Undernourishment: Quantile Evidence from Low- and Lower-Middle-Income Countries",
+  "citation": "Foods. 2026 Dec 3;15(23):4370. doi: 10.3390/foods15234370",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "xml_url": "s3://pmc-oa-opendata/PMC13858961.1/PMC13858961.1.xml?md5=5c773f1030fcc1f1eb67802854a926d3",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13858961.1/PMC13858961.1.pdf?md5=434d3e4d95aabd22473fbfe45b44948b",
+  "text_url": "s3://pmc-oa-opendata/PMC13858961.1/PMC13858961.1.txt?md5=d438305bf3a9205c77f9bfa2dc5cc475",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13858961.1/foods-15-04370-g001.webp?md5=1a267657437977df5ee84b2cbbc0e2df",
+    "s3://pmc-oa-opendata/PMC13858961.1/foods-15-04370-g002.webp?md5=5b234786389414b341c61b54e03d27a5"
+  ]
+}

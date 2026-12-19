@@ -1,0 +1,22 @@
+{
+  "pmcid": "PMC13858457",
+  "version": 1,
+  "pmid": 43177629,
+  "doi": "10.3390/foods15234345",
+  "mid": null,
+  "title": "Exploring the Link Between Salmonella in Chicken Ceca and Salmonella in Finished Chicken Carcasses",
+  "citation": "Foods. 2026 Dec 2;15(23):4345. doi: 10.3390/foods15234345",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13858457.1/PMC13858457.1.pdf?md5=b3bc2e379d6c96c53d7b83bab90d9e7b",
+  "xml_url": "s3://pmc-oa-opendata/PMC13858457.1/PMC13858457.1.xml?md5=37dabffd5e0acf7b2343d7f2b06588d7",
+  "text_url": "s3://pmc-oa-opendata/PMC13858457.1/PMC13858457.1.txt?md5=223252e5b2767cd0f03a081dda94fa3a",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13858457.1/foods-15-04345-g001.webp?md5=de3f92941c1b0c3c2f775cc718ae1d0d",
+    "s3://pmc-oa-opendata/PMC13858457.1/foods-15-04345-g002.webp?md5=cec12b77c6e27ac718fc8f050ce2891c",
+    "s3://pmc-oa-opendata/PMC13858457.1/foods-15-04345-g003.webp?md5=595a4e1e80ed4bf7f4fe479da30f583f"
+  ]
+}

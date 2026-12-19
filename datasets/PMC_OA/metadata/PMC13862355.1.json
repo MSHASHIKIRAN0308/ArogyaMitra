@@ -1,0 +1,27 @@
+{
+  "pmcid": "PMC13862355",
+  "version": 1,
+  "pmid": 43179063,
+  "doi": "10.1097/pq9.0000000000000952",
+  "mid": null,
+  "title": "Improving Postoperative Nutrition for Neonates with Critical Congenital Heart Disease through Quality Improvement",
+  "citation": "Pediatr Qual Saf. 2026 Dec 11;11(6):e952. doi: 10.1097/pq9.0000000000000952",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13862355.1/PMC13862355.1.pdf?md5=f96d4db771b95b92521ec282d5288fa9",
+  "xml_url": "s3://pmc-oa-opendata/PMC13862355.1/PMC13862355.1.xml?md5=53a2b5cfdb3cba517829763c75c1f29f",
+  "text_url": "s3://pmc-oa-opendata/PMC13862355.1/PMC13862355.1.txt?md5=e657b7a522546bc4cf727ff0d587dda1",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13862355.1/pqs-11-e952-g001.webp?md5=c3a16af1078b5a56977ca1b5b14d7ce6",
+    "s3://pmc-oa-opendata/PMC13862355.1/pqs-11-e952-g002.webp?md5=c5c2e28dfe18db26143028df8bb3d69d",
+    "s3://pmc-oa-opendata/PMC13862355.1/pqs-11-e952-g003.webp?md5=17d59e948f22f715263b89f06ca4c8a4",
+    "s3://pmc-oa-opendata/PMC13862355.1/pqs-11-e952-g004.webp?md5=dc0a47c14debf7c31ee2ca0c2b2ac28f",
+    "s3://pmc-oa-opendata/PMC13862355.1/pqs-11-e952-g005.webp?md5=072f20a0a599f7b776614b787b2b437d",
+    "s3://pmc-oa-opendata/PMC13862355.1/pqs-11-e952-g006.webp?md5=bdf558ed45ecdff6e8a416ad55140313",
+    "s3://pmc-oa-opendata/PMC13862355.1/pqs-11-e952-s001.pdf?md5=dd762657dd09e909022b065d9e52bf4d",
+    "s3://pmc-oa-opendata/PMC13862355.1/pqs-11-e952-s002.pdf?md5=2b0db5aaddbe3c4b239855eb2efd3766"
+  ]
+}

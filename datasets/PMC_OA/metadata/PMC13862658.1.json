@@ -1,0 +1,23 @@
+{
+  "pmcid": "PMC13862658",
+  "version": 1,
+  "pmid": 43171039,
+  "doi": "10.1007/s11883-026-01496-y",
+  "mid": null,
+  "title": "The Association Between Diet and Depression in Patients with Coronary Artery Disease – A Scoping Review of Contemporary Literature",
+  "citation": "Curr Atheroscler Rep. 2026 Dec 11;28(1):124. doi: 10.1007/s11883-026-01496-y",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "xml_url": "s3://pmc-oa-opendata/PMC13862658.1/PMC13862658.1.xml?md5=914db69ed95bf9c5ce6f270d263005b5",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13862658.1/PMC13862658.1.pdf?md5=d3f6a9ee9273c4f5a43c519a83bd5e80",
+  "text_url": "s3://pmc-oa-opendata/PMC13862658.1/PMC13862658.1.txt?md5=2697029451cede59840802b06af9b095",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13862658.1/11883_2026_1496_Fig1_HTML.webp?md5=f289903f9a0014cdf0b5fdb924f1b041",
+    "s3://pmc-oa-opendata/PMC13862658.1/11883_2026_1496_MOESM1_ESM.docx?md5=d2231b9588633fe5c7624fa2436c7d70",
+    "s3://pmc-oa-opendata/PMC13862658.1/11883_2026_1496_MOESM2_ESM.pdf?md5=dc9c9d38899671dfc12a462b14a911d9",
+    "s3://pmc-oa-opendata/PMC13862658.1/11883_2026_1496_MOESM3_ESM.pdf?md5=d157e285b3129cdabe42da45bbdbe340"
+  ]
+}

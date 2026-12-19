@@ -1,0 +1,23 @@
+{
+  "pmcid": "PMC13859047",
+  "version": 1,
+  "pmid": 43177633,
+  "doi": "10.3390/foods15234349",
+  "mid": null,
+  "title": "Colorful Trust, Confusing Choice: Consumer Use of Front-of-Pack Nutrition Labels and Implications for Agri-Food Producers in Romania",
+  "citation": "Foods. 2026 Dec 2;15(23):4349. doi: 10.3390/foods15234349",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13859047.1/PMC13859047.1.pdf?md5=5ca3ad9f782063a2b9bbaf8b72ad0c56",
+  "text_url": "s3://pmc-oa-opendata/PMC13859047.1/PMC13859047.1.txt?md5=c3937305e402a98d7bf18593ecfa7c58",
+  "xml_url": "s3://pmc-oa-opendata/PMC13859047.1/PMC13859047.1.xml?md5=5ec35e5f40c80434f7d995c0cc5b53eb",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13859047.1/foods-15-04349-g001.webp?md5=ae06de6fca31ca546d5dcc721fa2511a",
+    "s3://pmc-oa-opendata/PMC13859047.1/foods-15-04349-g002.webp?md5=2c8ac16b4f80eb751887db72d410dc27",
+    "s3://pmc-oa-opendata/PMC13859047.1/foods-15-04349-g003.webp?md5=68f47338857fe28ec779daae71483933",
+    "s3://pmc-oa-opendata/PMC13859047.1/foods-15-04349-s001.zip?md5=31e02ab8553b2c7cb627880733774c75"
+  ]
+}

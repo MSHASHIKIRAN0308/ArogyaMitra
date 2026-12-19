@@ -1,0 +1,23 @@
+{
+  "pmcid": "PMC13858857",
+  "version": 1,
+  "pmid": 43177566,
+  "doi": "10.3390/foods15234283",
+  "mid": null,
+  "title": "A Broad-Host-Range Bacteriophage vB-SENS-JZ291 Reduces Multidrug-Resistant Salmonella in Diverse Food Matrices",
+  "citation": "Foods. 2026 Nov 27;15(23):4283. doi: 10.3390/foods15234283",
+  "is_pmc_openaccess": true,
+  "is_manuscript": false,
+  "is_historical_ocr": false,
+  "is_retracted": false,
+  "license_code": "CC BY",
+  "xml_url": "s3://pmc-oa-opendata/PMC13858857.1/PMC13858857.1.xml?md5=a2951e1b184f1f67d069b2fd5a306320",
+  "text_url": "s3://pmc-oa-opendata/PMC13858857.1/PMC13858857.1.txt?md5=68fd898695ea2ec7d1f4afb102dc5366",
+  "pdf_url": "s3://pmc-oa-opendata/PMC13858857.1/PMC13858857.1.pdf?md5=2686737353dd9bd43a0be7b5d4568e23",
+  "media_urls": [
+    "s3://pmc-oa-opendata/PMC13858857.1/foods-15-04283-g001.webp?md5=9a396c390faedcd24b5a9c42b178eac0",
+    "s3://pmc-oa-opendata/PMC13858857.1/foods-15-04283-g002.webp?md5=1fa0395dc9d7fb0693ffe6ce8f48b2e3",
+    "s3://pmc-oa-opendata/PMC13858857.1/foods-15-04283-g003.webp?md5=bda95a795db43365cced94ea65c5bb36",
+    "s3://pmc-oa-opendata/PMC13858857.1/foods-15-04283-g004.webp?md5=298a96cb9ee80dc23118874cdec22baf"
+  ]
+}
