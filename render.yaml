@@ -1,0 +1,57 @@
+# Render Blueprint for ArogyaMitra
+# Repository: https://github.com/MSHASHIKIRAN0308/ArogyaMitra.git
+# NOTE: All secret values use `sync: false` and MUST be entered in the Render Dashboard.
+# Never commit real API keys or credentials to this file.
+
+services:
+  # 1. FastAPI Backend (Docker runtime for Tesseract OCR system dependency)
+  - type: web
+    name: arogyamitra-backend
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    plan: free
+    envVars:
+      - key: APP_NAME
+        value: ArogyaMitra API
+      - key: APP_ENV
+        value: production
+      - key: APP_VERSION
+        value: 0.1.0
+      # Set to your exact deployed frontend URL (comma-separated if multiple)
+      - key: CORS_ORIGINS
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: PRIVATE_UPLOAD_BUCKET
+        value: medical-reports
+      - key: MAX_UPLOAD_SIZE_MB
+        value: "10"
+
+  # 2. Next.js Frontend (Node runtime)
+  - type: web
+    name: arogyamitra-frontend
+    runtime: node
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start -- -H 0.0.0.0 -p $PORT
+    plan: free
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # Set to your deployed backend URL (no trailing slash), e.g. https://arogyamitra-backend.onrender.com
+      - key: NEXT_PUBLIC_API_URL
+        sync: false
+      - key: NEXT_PUBLIC_SUPABASE_URL
+        sync: false
+      - key: NEXT_PUBLIC_SUPABASE_ANON_KEY
+        sync: false
